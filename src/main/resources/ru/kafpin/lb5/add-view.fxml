@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+            prefHeight="250.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ru.kafpin.lb5.AddController">
+    <children>
+        <VBox prefHeight="250.0" prefWidth="400.0" spacing="5.0"
+              AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0"
+              AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+            <children>
+                <Label text="ID студента" />
+                <TextField fx:id="student_f" />
+                <Label text="ID преподавателя" />
+                <TextField fx:id="teacher_f" />
+                <Label text="Название предмета" />
+                <TextField fx:id="obj_f" />
+                <Label text="Оценка (2-5)" />
+                <TextField fx:id="score_f" />
+                <AnchorPane prefHeight="40.0" prefWidth="380.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#click_ok" text="OK"
+                                AnchorPane.leftAnchor="0.0" />
+                        <Button mnemonicParsing="false" onAction="#click_cancel" text="Отмена"
+                                AnchorPane.rightAnchor="0.0" />
+                    </children>
+                </AnchorPane>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
